@@ -1,0 +1,33 @@
+# Testing requirements for authentication API
+
+# Core testing framework
+pytest>=7.0.0
+pytest-cov>=4.0.0
+pytest-mock>=3.10.0
+pytest-xdist>=3.0.0  # For parallel test execution
+
+# Flask testing utilities
+pytest-flask>=1.2.0
+
+# Coverage reporting
+coverage>=7.0.0
+
+# Mock and testing utilities
+responses>=0.23.0
+factory-boy>=3.2.0
+faker>=18.0.0
+
+# Database testing
+pytest-postgresql>=4.1.0  # Optional: for PostgreSQL testing
+pytest-mysql>=2.3.0       # Optional: for MySQL testing
+
+# Performance testing
+pytest-benchmark>=4.0.0   # Optional: for performance tests
+
+# Test reporting
+pytest-html>=3.1.0        # HTML test reports
+pytest-json-report>=1.5.0 # JSON test reports
+
+# Code quality
+pytest-flake8>=1.1.0      # Optional: code style checking
+pytest-mypy>=0.10.0       # Optional: type checking

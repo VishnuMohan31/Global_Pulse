@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Pulse - Blog Detail</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/blog-detail.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="blog-detail-page">
+            <!-- Professional Header Section -->
+            <header class="dashboard-header">
+                <div class="header-content">
+                    <h1 style="color: #ffffff !important; text-shadow: none !important;">Global Pulse</h1>
+                    <p class="header-description" style="color: #ffffff !important; text-shadow: none !important;">Your
+                        premier destination for sharing thoughts, ideas, and connecting
+                        with a global community of writers and readers.</p>
+                </div>
+            </header>
+
+            <!-- Navigation Breadcrumb -->
+            <nav class="blog-navigation">
+                <div class="nav-container">
+                    <a href="dashboard.html" class="back-button">
+                        <i class="fas fa-arrow-left"></i>
+                        <span>Back to Dashboard</span>
+                    </a>
+                    <div class="breadcrumb">
+                        <span class="breadcrumb-item">Dashboard</span>
+                        <i class="fas fa-chevron-right"></i>
+                        <span class="breadcrumb-item current">Blog Detail</span>
+                    </div>
+                </div>
+            </nav>
+
+            <!-- Main Blog Content -->
+            <main class="blog-main">
+                <div class="blog-container">
+                    <!-- Blog Article -->
+                    <article class="blog-article">
+                        <header class="blog-header">
+                            <h1 class="blog-title" id="blog-title">
+                                <!-- Blog title will be loaded here via API -->
+                                Blog Title Placeholder
+                            </h1>
+                            <div class="blog-meta">
+                                <div class="meta-item">
+                                    <i class="fas fa-calendar"></i>
+                                    <span id="blog-date">Date will be loaded here</span>
+                                </div>
+                                <div class="meta-item">
+                                    <i class="fas fa-user"></i>
+                                    <span id="blog-author">Author will be loaded here</span>
+                                </div>
+                                <div class="meta-item">
+                                    <i class="fas fa-clock"></i>
+                                    <span id="blog-read-time">Read time will be loaded here</span>
+                                </div>
+                            </div>
+                        </header>
+
+                        <div class="blog-featured-image" id="blog-image">
+                            <!-- Featured image will be loaded here via API -->
+                            <div class="image-placeholder">
+                                <i class="fas fa-image"></i>
+                                <span>Featured image will be loaded here</span>
+                            </div>
+                        </div>
+
+                        <div class="blog-content" id="blog-content">
+                            <!-- Blog content will be loaded here via API -->
+                            <div class="content-placeholder">
+                                <p>Blog content will be dynamically loaded here through API integration.</p>
+                                <p>This area is structured and ready for your content management system.</p>
+                            </div>
+                        </div>
+
+                        <footer class="blog-footer">
+                            <div class="blog-tags" id="blog-tags">
+                                <!-- Tags will be loaded here via API -->
+                                <span class="tag-placeholder">Tags will be loaded here</span>
+                            </div>
+                            <div class="blog-actions">
+                                <button class="action-btn like-btn">
+                                    <i class="fas fa-heart"></i>
+                                    <span>Like</span>
+                                </button>
+                                <button class="action-btn share-btn">
+                                    <i class="fas fa-share"></i>
+                                    <span>Share</span>
+                                </button>
+                                <button class="action-btn bookmark-btn">
+                                    <i class="fas fa-bookmark"></i>
+                                    <span>Save</span>
+                                </button>
+                            </div>
+                        </footer>
+                    </article>
+
+                    <!-- Blog Sidebar -->
+                    <aside class="blog-sidebar">
+                        <div class="author-card">
+                            <div class="author-avatar" id="author-avatar">
+                                <div class="avatar-placeholder">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                            </div>
+                            <div class="author-info">
+                                <h3 class="author-name" id="author-name">Author Name</h3>
+                                <p class="author-bio" id="author-bio">Author bio will be loaded here via API</p>
+                            </div>
+                            <button class="follow-btn">
+                                <i class="fas fa-plus"></i>
+                                <span>Follow</span>
+                            </button>
+                        </div>
+
+                        <div class="related-posts">
+                            <h3>Related Posts</h3>
+                            <div class="related-list" id="related-posts">
+                                <!-- Related posts will be loaded here via API -->
+                                <div class="related-placeholder">
+                                    <p>Related posts will be loaded here</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="blog-stats">
+                            <h3>Post Statistics</h3>
+                            <div class="stats-grid">
+                                <div class="stat-item">
+                                    <span class="stat-number" id="views-count">0</span>
+                                    <span class="stat-label">Views</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-number" id="likes-count">0</span>
+                                    <span class="stat-label">Likes</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-number" id="shares-count">0</span>
+                                    <span class="stat-label">Shares</span>
+                                </div>
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+            </main>
+
+            <!-- Professional Footer Section -->
+            <footer class="dashboard-footer">
+                <div class="footer-content">
+                    <div class="footer-main">
+                        <div class="footer-brand">
+                            <h3>Global Pulse</h3>
+                            <p>Empowering voices worldwide through digital storytelling and community connection.</p>
+                        </div>
+                        <div class="footer-links">
+                            <div class="footer-column">
+                                <h4>Platform</h4>
+                                <ul>
+                                    <li><a href="#">About Us</a></li>
+                                    <li><a href="#">Features</a></li>
+                                    <li><a href="#">Pricing</a></li>
+                                    <li><a href="#">Blog</a></li>
+                                </ul>
+                            </div>
+                            <div class="footer-column">
+                                <h4>Support</h4>
+                                <ul>
+                                    <li><a href="#">Help Center</a></li>
+                                    <li><a href="#">Contact Us</a></li>
+                                    <li><a href="#">Community</a></li>
+                                    <li><a href="#">Guidelines</a></li>
+                                </ul>
+                            </div>
+                            <div class="footer-column">
+                                <h4>Legal</h4>
+                                <ul>
+                                    <li><a href="#">Privacy Policy</a></li>
+                                    <li><a href="#">Terms of Service</a></li>
+                                    <li><a href="#">Cookie Policy</a></li>
+                                    <li><a href="#">DMCA</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="footer-bottom">
+                        <div class="copyright">
+                            <p>&copy; 2025 Global Pulse. All Rights Reserved. | Empowering voices worldwide</p>
+                        </div>
+                        <div class="footer-social">
+                            <a href="#" aria-label="Twitter">📱</a>
+                            <a href="#" aria-label="LinkedIn">💼</a>
+                            <a href="#" aria-label="Facebook">📘</a>
+                            <a href="#" aria-label="Instagram">📷</a>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/blog-detail.js"></script>
+</body>
+
+</html>

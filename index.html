@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Pulse - Login</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/login.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="login-card">
+            <div class="welcome-section">
+                <h1>Welcome to Global Pulse</h1>
+                <h2>Sign in to your account</h2>
+            </div>
+
+            <form id="loginForm" class="login-form">
+                <div class="form-group floating">
+                    <input type="email" id="email" name="email" placeholder=" " required>
+                    <label for="email">Email Address</label>
+                </div>
+
+                <div class="form-group floating password-field">
+                    <input type="password" id="password" name="password" placeholder=" " required>
+                    <label for="password">Password</label>
+                    <i class="fas fa-eye-slash password-toggle" onclick="togglePassword('password')"></i>
+                </div>
+
+                <div class="forgot-password">
+                    <a href="#"
+                        onclick="showMessage('Password reset functionality will be implemented with API integration', 'info'); return false;">Forgot
+                        your password?</a>
+                </div>
+
+                <button type="submit" class="btn-primary">
+                    Sign in to Dashboard
+                </button>
+            </form>
+
+            <div class="create-account-link">
+                <p>Don't have an account? <a href="create-account.html">Create New Account</a></p>
+            </div>
+
+            <div class="social-login">
+                <div class="social-login-text">Or continue with</div>
+                <!-- Social login buttons can be added here in future -->
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/login.js"></script>
+</body>
+
+</html>

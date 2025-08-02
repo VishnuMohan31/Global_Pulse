@@ -1,0 +1,218 @@
+/* Premium Login Page Styles */
+
+.login-card {
+    background: var(--bg-primary);
+    backdrop-filter: blur(20px);
+    padding: 48px;
+    border-radius: var(--border-radius-xl);
+    box-shadow: var(--shadow-xl);
+    max-width: 480px;
+    margin: 0 auto;
+    text-align: center;
+    position: relative;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    overflow: hidden;
+}
+
+.login-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: var(--primary-color);
+}
+
+.login-card::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(233, 30, 99, 0.08) 0%, transparent 70%);
+    animation: rotate 20s linear infinite;
+    z-index: -1;
+}
+
+@keyframes rotate {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.login-card h1 {
+    color: var(--primary-color);
+    margin-bottom: 8px;
+    font-size: clamp(28px, 4vw, 36px);
+    font-weight: 800;
+    position: relative;
+    text-shadow: 0 2px 4px rgba(26, 26, 46, 0.1);
+}
+
+.login-card h2 {
+    color: var(--text-secondary);
+    margin-bottom: 40px;
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.login-form {
+    text-align: left;
+    margin-bottom: 32px;
+}
+
+.create-account-link {
+    margin-top: 32px;
+    text-align: center;
+    padding-top: 24px;
+    border-top: 1px solid var(--bg-tertiary);
+}
+
+.create-account-link p {
+    color: var(--text-secondary);
+    font-size: 14px;
+    font-weight: 500;
+    margin: 0;
+}
+
+.create-account-link a {
+    color: var(--accent-color);
+    text-decoration: none;
+    font-weight: 600;
+    transition: var(--transition-smooth);
+}
+
+.create-account-link a:hover {
+    color: var(--accent-color);
+    transform: scale(1.08);
+    text-shadow: 0 2px 4px rgba(233, 30, 99, 0.2);
+}
+
+/* Professional Welcome Section */
+.welcome-section {
+    margin-bottom: 40px;
+    position: relative;
+}
+
+.welcome-section::after {
+    content: '';
+    position: absolute;
+    bottom: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 3px;
+    background: var(--primary-color);
+    border-radius: 2px;
+}
+
+/* Enhanced Form Styling for Login */
+.login-form .form-group {
+    margin-bottom: 28px;
+}
+
+.login-form .form-group:last-of-type {
+    margin-bottom: 32px;
+}
+
+/* Forgot Password Link */
+.forgot-password {
+    text-align: right;
+    margin-top: -20px;
+    margin-bottom: 24px;
+}
+
+.forgot-password a {
+    font-size: 13px;
+    color: var(--text-light);
+    font-weight: 500;
+    text-decoration: none;
+    transition: var(--transition-smooth);
+}
+
+.forgot-password a:hover {
+    color: var(--accent-color);
+}
+
+/* Social Login Section (for future enhancement) */
+.social-login {
+    margin-top: 32px;
+    padding-top: 24px;
+    border-top: 1px solid var(--bg-tertiary);
+}
+
+.social-login-text {
+    color: var(--text-light);
+    font-size: 13px;
+    margin-bottom: 16px;
+    position: relative;
+}
+
+.social-login-text::before,
+.social-login-text::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    width: 40%;
+    height: 1px;
+    background: var(--bg-tertiary);
+}
+
+.social-login-text::before {
+    left: 0;
+}
+
+.social-login-text::after {
+    right: 0;
+}
+
+/* Password Toggle Icon */
+.password-field {
+    position: relative;
+}
+
+.password-toggle {
+    position: absolute;
+    right: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-light);
+    cursor: pointer;
+    font-size: 16px;
+    transition: var(--transition-smooth);
+    z-index: 10;
+}
+
+.password-toggle:hover {
+    color: var(--primary-color);
+}
+
+.password-field input {
+    padding-right: 45px;
+}
+
+/* Responsive Design for Login */
+@media (max-width: 768px) {
+    .login-card {
+        padding: 32px 24px;
+        margin: 16px;
+        max-width: none;
+    }
+    
+    .login-card h1 {
+        font-size: 28px;
+    }
+    
+    .login-card h2 {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .login-card {
+        padding: 24px 20px;
+    }
+}
