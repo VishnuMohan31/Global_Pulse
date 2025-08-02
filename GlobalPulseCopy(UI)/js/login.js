@@ -28,9 +28,9 @@ document.addEventListener('DOMContentLoaded', function() {
             return;
         }
         
-        // Prepare data for API call (Flask API expects username field)
+        // Prepare data for API call
         const loginData = {
-            username: email,  // Flask API uses 'username' field for email/username
+            email: email,
             password: password
         };
         
@@ -40,8 +40,8 @@ document.addEventListener('DOMContentLoaded', function() {
         submitBtn.classList.add('btn-loading');
         submitBtn.disabled = true;
         
-        // API call to Flask login endpoint
-        fetch('http://localhost:5000/api/login', {
+        // API call to login endpoint
+        fetch('/api/auth/login', {
             method: 'POST',
             headers: {
                 'Content-Type': 'application/json',
@@ -50,13 +50,13 @@ document.addEventListener('DOMContentLoaded', function() {
         })
         .then(response => response.json())
         .then(data => {
-            if (data.message === 'Login successful') {
-                // Store user data in localStorage (Flask API format)
-                localStorage.setItem('userToken', data.token);
+            if (data.success) {
+                // Store user data in localStorage
+                localStorage.setItem('userToken', data.data.token);
                 localStorage.setItem('userData', JSON.stringify({
-                    userId: data.user.id,
-                    username: data.user.username,
-                    email: data.user.email
+                    userId: data.data.userId,
+                    fullName: data.data.fullName,
+                    email: data.data.email
                 }));
                 
                 showMessage('Login successful!', 'success');
@@ -64,7 +64,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     redirectTo('dashboard.html');
                 }, 1000);
             } else {
-                showMessage(data.error || 'Login failed', 'error');
+                showMessage(data.message || 'Login failed', 'error');
             }
         })
         .catch(error => {

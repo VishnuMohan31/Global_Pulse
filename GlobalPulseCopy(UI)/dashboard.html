@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Pulse - Dashboard</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="dashboard">
+            <!-- Professional Header Section -->
+            <header class="dashboard-header">
+                <div class="header-content">
+                    <h1 style="color: #ffffff !important; text-shadow: none !important;">Welcome to Global Pulse</h1>
+                    <p class="header-description" style="color: #ffffff !important; text-shadow: none !important;">Your
+                        premier destination for sharing thoughts, ideas, and connecting
+                        with a global community of writers and readers.</p>
+                </div>
+            </header>
+
+            <!-- Two-Column Layout: Profile Sidebar + Blog Content -->
+            <div class="dashboard-main">
+                <!-- Left Sidebar: Profile Section -->
+                <aside class="profile-sidebar">
+                    <div class="profile-card">
+                        <div class="profile-avatar">
+                            <div class="avatar-placeholder">
+                                <i class="fas fa-user"></i>
+                            </div>
+                        </div>
+                        <div class="profile-info">
+                            <h3 class="profile-name" id="profileName">Loading...</h3>
+                            <p class="profile-email" id="profileEmail">Loading...</p>
+                        </div>
+                    </div>
+
+                    <nav class="profile-navigation">
+                        <ul class="nav-menu">
+                            <li class="nav-item active">
+                                <a href="#" class="nav-link">
+                                    <i class="fas fa-home"></i>
+                                    <span>Dashboard</span>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#" class="nav-link">
+                                    <i class="fas fa-user-edit"></i>
+                                    <span>Edit Profile</span>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#" class="nav-link">
+                                    <i class="fas fa-cog"></i>
+                                    <span>Settings</span>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#" class="nav-link">
+                                    <i class="fas fa-bell"></i>
+                                    <span>Notifications</span>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#" class="nav-link">
+                                    <i class="fas fa-bookmark"></i>
+                                    <span>Saved Posts</span>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#" class="nav-link">
+                                    <i class="fas fa-sign-out-alt"></i>
+                                    <span>Logout</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </nav>
+                </aside>
+
+                <!-- Main Content Area: Blog/News Feed -->
+                <main class="dashboard-content">
+                    <div class="content-header">
+                        <h2>Latest News & Blogs</h2>
+                        <p>Stay updated with the latest stories and insights</p>
+                    </div>
+
+                    <div class="blog-feed">
+                        <!-- Blog placeholder sections - will be populated via API -->
+                        <div class="blog-placeholder clickable" data-blog-id="1"
+                            onclick="window.location.href='blog-detail.html?id=1'">
+                            <div class="placeholder-content">
+                                <!-- Blog content will be loaded here -->
+                            </div>
+                        </div>
+
+                        <div class="blog-placeholder clickable" data-blog-id="2"
+                            onclick="window.location.href='blog-detail.html?id=2'">
+                            <div class="placeholder-content">
+                                <!-- Blog content will be loaded here -->
+                            </div>
+                        </div>
+
+                        <div class="blog-placeholder clickable" data-blog-id="3"
+                            onclick="window.location.href='blog-detail.html?id=3'">
+                            <div class="placeholder-content">
+                                <!-- Blog content will be loaded here -->
+                            </div>
+                        </div>
+
+                        <div class="blog-placeholder clickable" data-blog-id="4"
+                            onclick="window.location.href='blog-detail.html?id=4'">
+                            <div class="placeholder-content">
+                                <!-- Blog content will be loaded here -->
+                            </div>
+                        </div>
+                    </div>
+                </main>
+
+                <!-- Professional AI Chat Bot -->
+                <div class="chat-bot-container">
+                    <div class="chat-bubble">
+                        <div class="bot-icon-wrapper">
+                            <i class="fas fa-robot bot-icon"></i>
+                        </div>
+                        <div class="bot-text">Ask Bot</div>
+                        <div class="chat-tail"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Professional Footer Section -->
+            <footer class="dashboard-footer">
+                <div class="footer-content">
+                    <div class="footer-main">
+                        <div class="footer-brand">
+                            <h3>Global Pulse</h3>
+                            <p>Empowering voices worldwide through digital storytelling and community connection.</p>
+                        </div>
+                        <div class="footer-links">
+                            <div class="footer-column">
+                                <h4>Platform</h4>
+                                <ul>
+                                    <li><a href="#">About Us</a></li>
+                                    <li><a href="#">Features</a></li>
+                                    <li><a href="#">Pricing</a></li>
+                                    <li><a href="#">Blog</a></li>
+                                </ul>
+                            </div>
+                            <div class="footer-column">
+                                <h4>Support</h4>
+                                <ul>
+                                    <li><a href="#">Help Center</a></li>
+                                    <li><a href="#">Contact Us</a></li>
+                                    <li><a href="#">Community</a></li>
+                                    <li><a href="#">Guidelines</a></li>
+                                </ul>
+                            </div>
+                            <div class="footer-column">
+                                <h4>Legal</h4>
+                                <ul>
+                                    <li><a href="#">Privacy Policy</a></li>
+                                    <li><a href="#">Terms of Service</a></li>
+                                    <li><a href="#">Cookie Policy</a></li>
+                                    <li><a href="#">DMCA</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="footer-bottom">
+                        <div class="copyright">
+                            <p>&copy; 2025 Global Pulse. All Rights Reserved. | Empowering voices worldwide</p>
+                        </div>
+                        <div class="footer-social">
+                            <a href="#" aria-label="Twitter">📱</a>
+                            <a href="#" aria-label="LinkedIn">💼</a>
+                            <a href="#" aria-label="Facebook">📘</a>
+                            <a href="#" aria-label="Instagram">📷</a>
+                        </div>
+                    </div>
+            </footer>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+
+</html>

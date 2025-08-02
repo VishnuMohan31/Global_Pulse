@@ -7,7 +7,7 @@ document.addEventListener('DOMContentLoaded', function() {
     
     if (!userToken || !userData) {
         // Redirect to login if not authenticated
-        showMessage('Please login to access this page', 'error');
+        showMessage('Please log in to access this page', 'error');
         setTimeout(() => {
             window.location.href = 'index.html';
         }, 1500);

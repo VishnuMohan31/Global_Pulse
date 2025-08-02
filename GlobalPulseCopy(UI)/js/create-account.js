@@ -79,11 +79,12 @@ document.addEventListener('DOMContentLoaded', function() {
             return;
         }
         
-        // Prepare data for API call (Flask API format)
+        // Prepare data for API call
         const registrationData = {
-            username: fullName,  // Flask API uses 'username' field
+            fullName: fullName,
             email: emailAddress,
-            password: newPassword
+            password: newPassword,
+            confirmPassword: confirmPassword
         };
         
         // Show loading state
@@ -92,8 +93,8 @@ document.addEventListener('DOMContentLoaded', function() {
         submitBtn.textContent = 'Creating Account...';
         submitBtn.disabled = true;
         
-        // API call to Flask registration endpoint
-        fetch('http://localhost:5000/api/register', {
+        // API call to registration endpoint
+        fetch('/api/auth/register', {
             method: 'POST',
             headers: {
                 'Content-Type': 'application/json',
@@ -102,7 +103,7 @@ document.addEventListener('DOMContentLoaded', function() {
         })
         .then(response => response.json())
         .then(data => {
-            if (data.message === 'User registered successfully') {
+            if (data.success) {
                 // Don't store tokens - user needs to login explicitly
                 showMessage('Account created successfully! Redirecting to login...', 'success');
                 setTimeout(() => {
@@ -110,7 +111,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     window.location.href = 'index.html?registered=true';
                 }, 1500);
             } else {
-                showMessage(data.error || 'Registration failed', 'error');
+                showMessage(data.message || 'Registration failed', 'error');
             }
         })
         .catch(error => {
